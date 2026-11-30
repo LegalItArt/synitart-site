@@ -152,7 +152,7 @@ const sites=[
  ["HeirWise™","상속·증여 계산기","https://finitart.com/calculator.html","finitart.com","--hw"],
  ["SynBerry","AI 스마트팜으로 기르고, 나누고, 체험해요","https://synberry.synitart.com/","synberry.synitart.com","--sb"]];
 const books=[
- ["『상속설계의 기술』","법정상속분·유류분·증여 설계·상속재원까지 한 권에 담았어요. 저작권 등록","https://finitart.com/book.html","finitart.com/book.html","--hw"],
+ ["『상속설계의 기술』","법정상속분·유류분·증여 설계·상속재원까지 한 권에 담았어요.","https://finitart.com/book.html","finitart.com/book.html","--hw"],
  ["『딸기재배의 정석』","육묘부터 유통·경영까지 엮은 재배 교과서예요. 저작권 등록 2026.11","https://synberry.synitart.com/book.html","synberry.synitart.com/book.html","--sb"]];
 const card=s=>!s[2]?`<div class="card" style="--c:var(${s[4]});border-top-style:dashed"><span class="n">${s[0]}</span><span class="d">${s[1]}</span><span class="u" style="color:var(--muted)">사이트 준비 중</span></div>`:`<a class="card" style="--c:var(${s[4]})" href="${s[2]}" target="_blank" rel="noopener"><span class="n">${s[0]}</span><span class="d">${s[1]}</span><span class="u">${s[3]} ↗</span></a>`;
 document.getElementById('sites').innerHTML=sites.map(card).join('');
