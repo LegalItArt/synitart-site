@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:신대식 AI Agent 코치;;;;
+FN;CHARSET=UTF-8:신대식 AI Agent 코치
+ORG;CHARSET=UTF-8:SynItArt
+TITLE;CHARSET=UTF-8:AI Agent 코치
+TEL;TYPE=CELL:+82-10-2088-5383
+EMAIL;TYPE=INTERNET:syn@synitart.com
+URL:https://synitart.com/coach/
+NOTE;CHARSET=UTF-8:AI Agent 무료 2시간 코칭
+END:VCARD

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>신청 완료 · AI Agent 코칭</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#0B1220);--surface:light-dark(#F4F1F6,#152033);--ink:light-dark(#0F172A,#F5F7FA);--muted:light-dark(#475569,#B6C2D1);--line:light-dark(#94A3B8,#33445C);--ac:light-dark(#86198F,#F0ABFC);--ac-ink:light-dark(#FFFFFF,#0B1220)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);font:18px/1.6 'Noto Sans KR',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all}
+main{width:min(100%,480px);padding:32px 16px}
+.ok{font-size:22px;font-weight:900;color:var(--ac);margin:0 0 8px}
+h1{font-size:34px;line-height:1.2;font-weight:900;margin:0 0 24px;text-wrap:balance}
+.card{background:var(--surface);border-radius:16px;padding:20px;margin-bottom:16px}
+.card b{display:block;font-size:22px}
+.card span{color:var(--muted);font-size:17px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:64px;border-radius:14px;font-weight:900;font-size:22px;text-decoration:none;margin-bottom:12px;transition:transform .15s ease-out}
+.btn:active{transform:scale(.96)}
+.btn.main{background:var(--ac);color:var(--ac-ink)}
+.btn.line{border:2px solid var(--line);color:var(--ink);font-size:19px;font-weight:700}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.tip{font-size:16px;color:var(--muted);margin:16px 0 0}
+</style>
+</head>
+<body>
+<main>
+  <p class="ok">✓ 신청 완료</p>
+  <h1>연락드릴 번호를<br>저장해 주세요</h1>
+  <div class="card"><b>신대식 AI Agent 코치</b><span>010-2088-5383 · syn@synitart.com</span></div>
+  <a class="btn main" href="syn-daesik.vcf" download="신대식_AI_Agent_코치.vcf" type="text/vcard">연락처 저장</a>
+  <a class="btn line" href="tel:01020885383">전화 걸기</a>
+  <a class="btn line" href="./">코칭 안내로 돌아가기</a>
+  <p class="tip">카카오톡에서 저장이 안 되면 오른쪽 위 ⋮ → 「다른 브라우저로 열기」</p>
+</main>
+</body>
+</html>
