@@ -3,160 +3,278 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Agent 무료 체험 · 신대식</title>
+<title>AI Agent 무료 2시간 · 신대식</title>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://synitart.com/coach/">
-<meta property="og:title" content="대표님, 먼저 무료로 경험해 보세요 · 신대식">
-<meta property="og:description" content="회사 일, AI Agent에게 맡기는 법. 첫 상담과 1호 Agent 시연까지 무료예요.">
+<meta property="og:title" content="대표님, 무료 2시간 · AI Agent 코칭 신대식">
+<meta property="og:description" content="회사 일, AI Agent에게 맡기는 법. 2시간 안에 우리 회사 1호 Agent를 만들어 드립니다.">
 <meta property="og:image" content="https://synitart.com/coach/card.png">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="1080">
-<meta name="description" content="대표님 회사의 반복 업무를 AI Agent로 줄이는 1:1 코칭. 첫 상담과 1호 Agent 시연까지 무료예요.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800&display=swap">
+<meta name="description" content="대표님 회사의 반복 업무를 AI Agent로 줄이는 1:1 코칭. 무료 2시간, 1호 Agent를 들고 가세요.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap">
 <style>
+/* VOICE: 신뢰형·차분, 법인 대표님이 1분 안에 판단
+   IDEA: 휴대폰 세로 쇼츠 한 편 — 불편 3개 → 해결 3개 → 신청
+   PICTURE: 첫 화면 오른쪽(모바일은 제목 아래) 9:16 쇼츠 프레임
+   COLOUR and TYPE: 다크 #0B1220 + 코칭 강조 #F0ABFC(10.6:1) / 라이트 #86198F(8.2:1), Noto Sans KR 400·700·900
+   LAYOUT: 히어로+쇼츠 → 풀어내는 법 3행 → 2시간 시간표 → 강사 → 비용 → 신청 */
 :root{color-scheme:light dark;
---bg:light-dark(#FFFFFF,#0B1220);--surface:light-dark(#F1F5F9,#152033);--ink:light-dark(#0F172A,#F5F7FA);
---muted:light-dark(#475569,#B6C2D1);--line:light-dark(#94A3B8,#33445C);--accent:light-dark(#0F172A,#E2E8F0);
---cta:light-dark(#9A3412,#FFB020);--cta-ink:light-dark(#FFFFFF,#0B1220);--kakao:#FEE500;
---hw:light-dark(#6B4E00,#E9C46A);--sb:light-dark(#166534,#4ADE80);--nu:light-dark(#7A4200,#FFB020);
---sea:light-dark(#035E7B,#4CC9F0);--law:light-dark(#4C1D95,#C4B5FD);--ai:light-dark(#035E7B,#7CC4FF)}
+--bg:light-dark(#FFFFFF,#0B1220);--surface:light-dark(#F4F1F6,#152033);--ink:light-dark(#0F172A,#F5F7FA);
+--muted:light-dark(#475569,#B6C2D1);--line:light-dark(#94A3B8,#33445C);
+--ac:light-dark(#86198F,#F0ABFC);--ac-ink:light-dark(#FFFFFF,#0B1220);--warn:light-dark(#7A4200,#FFB020);
+--hw:light-dark(#6B4E00,#E9C46A);--sb:light-dark(#166534,#4ADE80)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 'Pretendard Variable',Pretendard,'Noto Sans KR',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;overflow-x:clip;word-break:keep-all}
 .wrap{max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px)}
-h1{font-size:clamp(34px,5.5vw,56px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
-h2{font-size:26px;margin:0 0 16px;line-height:1.3}
-.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center;padding-bottom:32px;border-bottom:6px solid var(--accent)}
-.kicker{font-weight:800;color:var(--cta);font-size:20px;margin:0 0 8px}
-.lead{font-size:21px;margin:0 0 20px;color:var(--muted);text-wrap:pretty}
-.who{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;font-size:20px}
-.who b{font-size:24px}
-.badge{display:inline-flex;align-items:center;border:2px solid var(--accent);border-radius:999px;padding:4px 14px;font-weight:800;font-size:17px}
-.ctas{display:flex;flex-direction:column;gap:12px;background:var(--surface);border-radius:16px;padding:24px}
-.ctas p{margin:0 0 4px;font-weight:700}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:60px;padding:12px 20px;border-radius:12px;font-weight:800;font-size:21px;text-decoration:none;border:2px solid transparent;transition:transform .15s ease-out}
-.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
-.btn:focus-visible,.card:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.btn.main{background:var(--cta);color:var(--cta-ink)}
-.btn.kakao{background:var(--kakao);color:#191600}
-.btn.tel{border-color:var(--line);color:var(--ink)}
-.btn small{font-weight:700;font-size:16px}
-.fine{font-size:15px;color:var(--muted);margin:4px 0 0}
-section{margin-top:40px}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:s}
-.steps li{background:var(--surface);border-radius:12px;padding:16px;border-top:6px solid var(--cta);counter-increment:s}
-.steps li::before{content:counter(s);display:block;font-size:32px;font-weight:800;color:var(--cta);line-height:1}
-.steps b{display:block;font-size:20px;margin:8px 0 4px}
-.steps span{color:var(--muted);font-size:17px}
+h1{font-size:clamp(34px,5.5vw,56px);line-height:1.12;margin:0 0 16px;font-weight:900;text-wrap:balance}
+h2{font-size:28px;line-height:1.3;margin:0 0 16px;text-wrap:balance}
+p{margin:0}
+.kicker{font-weight:900;color:var(--ac);font-size:22px;margin-bottom:8px}
+.lead{font-size:21px;color:var(--muted);margin-bottom:24px;text-wrap:pretty}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.who{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:24px;font-size:18px;color:var(--muted)}
+.who b{font-size:24px;color:var(--ink)}
+.ctas{display:flex;flex-direction:column;gap:12px;max-width:440px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:60px;padding:12px 20px;border-radius:12px;font-weight:900;font-size:21px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s ease-out}
+.btn:active{transform:scale(.96)}
+.btn.main{background:var(--ac);color:var(--ac-ink)}
+.btn.line{border-color:var(--line);color:var(--ink);background:transparent;font-size:19px;font-weight:700}
+.btn small{font-size:16px;font-weight:700}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.fine{font-size:16px;color:var(--muted)}
+/* 쇼츠 */
+.shorts{position:relative;width:min(100%,360px);aspect-ratio:9/16;margin:0 auto;border-radius:28px;background:#0B1220;color:#F5F7FA;border:2px solid var(--line);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.prog{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:4px;z-index:3}
+.prog i{flex:1;height:4px;border-radius:2px;background:#33445C;overflow:hidden}
+.prog i b{display:block;height:100%;width:0;background:#F0ABFC}
+.prog i.done b{width:100%}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:56px 24px 88px;opacity:0;transition:opacity .3s ease-out;pointer-events:none}
+.scene.on{opacity:1;pointer-events:auto}
+.scene .tag{font-size:16px;font-weight:700;color:#F0ABFC}
+.scene .big{font-size:30px;line-height:1.3;font-weight:900;text-wrap:balance}
+.scene .big em{font-style:normal;color:#F0ABFC}
+.scene .big s{color:#B6C2D1;font-weight:700}
+.scene .note{font-size:16px;color:#B6C2D1}
+.fix{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.fix li{font-size:19px;line-height:1.4;opacity:0;transform:translateY(8px);transition:opacity .3s ease-out,transform .3s ease-out}
+.fix li b{display:block;color:#F0ABFC;font-size:22px}
+.scene.on .fix li{opacity:1;transform:none}
+.scene.on .fix li:nth-child(2){transition-delay:.9s}.scene.on .fix li:nth-child(3){transition-delay:1.8s}
+.scene .btn{margin-top:8px}
+.ctrl{position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:8px;z-index:3}
+.ctrl button{flex:1;min-height:48px;border-radius:12px;border:2px solid #33445C;background:#152033;color:#F5F7FA;font:700 17px/1 inherit;cursor:pointer}
+.tap{position:absolute;inset:0;z-index:1;background:none;border:0;cursor:pointer}
+/* 풀어내는 법 */
+section{margin-top:56px}
+.solve{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);gap:0;background:var(--surface);border-radius:16px;overflow:hidden}
+.row>div{padding:20px}
+.row .p{font-weight:900;font-size:20px}
+.row .m{border-inline:1px solid var(--line)}
+.row .m b{display:block;color:var(--ac);font-size:21px;margin-bottom:4px}
+.row .w{font-size:17px;color:var(--muted)}
+.row .k{display:block;font-size:15px;font-weight:700;color:var(--muted);margin-bottom:4px}
+/* 시간표 */
+.plan{list-style:none;margin:0;padding:0;border-top:2px solid var(--line)}
+.plan li{display:grid;grid-template-columns:7em minmax(0,1fr) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.plan .t{font-weight:900;font-size:20px;color:var(--ac);font-variant-numeric:tabular-nums;white-space:nowrap}
+.plan .d{font-weight:700}
+.plan .o{color:var(--muted);font-size:17px}
+.plan li.after{border-top:2px dashed var(--line)}
+/* 결과 */
 .ex{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.ex div{background:var(--surface);border-radius:12px;padding:16px}
+.ex div{background:var(--surface);border-radius:16px;padding:20px}
 .ex b{display:block;font-size:19px}
-.ex .num{font-size:30px;font-weight:800;color:var(--ai);font-variant-numeric:tabular-nums;margin:6px 0}
+.ex .num{font-size:32px;font-weight:900;color:var(--ac);font-variant-numeric:tabular-nums;margin:4px 0;white-space:nowrap}
 .ex .num s{color:var(--muted);font-weight:700;font-size:22px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px}
-.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
-.total b{font-size:clamp(40px,5vw,56px);line-height:1;color:var(--ai);font-variant-numeric:tabular-nums}
+/* 강사 */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+.total b{font-size:clamp(40px,5vw,56px);line-height:1;color:var(--ac);font-variant-numeric:tabular-nums}
 .bars{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
 .bar .t{display:flex;justify-content:space-between;gap:12px;font-size:17px}
 .bar .t span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--muted)}
 .track{height:14px;background:var(--surface);border-radius:8px;overflow:hidden;margin-top:4px}
-.fill{height:100%;background:var(--ai);border-radius:8px;width:0;transition:width .6s ease-out}
-.story p{margin:0 0 12px}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.card{display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:12px;background:var(--surface);color:var(--ink);text-decoration:none;border-top:6px solid var(--c);transition:transform .15s ease-out}
-a.card:hover{transform:translateY(-2px)}
-.card .n{font-weight:800;font-size:19px}
+.fill{height:100%;background:var(--ac);border-radius:8px}
+.fields{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:8px}
+.fields li{display:grid;grid-template-columns:4em minmax(0,1fr);gap:12px;padding:12px 16px;background:var(--surface);border-radius:12px}
+.fields li b{color:var(--ac)}
+.story p{margin-bottom:8px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:12px;background:var(--surface);color:var(--ink);text-decoration:none;border:2px solid transparent}
+.card:hover{border-color:var(--c)}
+.card .n{font-weight:900;font-size:19px}
 .card .d{font-size:16px;color:var(--muted);line-height:1.45}
 .card .u{font-size:15px;margin-top:auto;padding-top:8px;font-weight:700;color:var(--c)}
-.books{margin-top:12px}.books .card{grid-column:span 2}
+/* 비용·마무리 */
+.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.price div{border:2px solid var(--line);border-radius:16px;padding:20px}
+.price div.free{border-color:var(--ac)}
+.price b{display:block;font-size:20px}
+.price .won{font-size:30px;font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
+.price .free .won{color:var(--ac)}
+.end{margin-top:56px;padding:32px;border-radius:20px;background:var(--surface);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:24px;align-items:center}
+.end h2{margin:0}
 .sticky{display:none}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
-footer p{margin:0 0 6px}
-@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.ex{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.books .card{grid-column:auto}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+footer p{margin-bottom:6px}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+ .hero,.end{grid-template-columns:minmax(0,1fr)}
+ .row{grid-template-columns:minmax(0,1fr)}.row .m{border-inline:0;border-block:1px solid var(--line)}
+ .plan li{grid-template-columns:5em minmax(0,1fr)}.plan .o{grid-column:2}
+ .ex,.price{grid-template-columns:minmax(0,1fr)}
+ .cards{grid-template-columns:minmax(0,1fr)}
  .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 4px 16px rgba(0,0,0,.35)}
  body{padding-bottom:88px}}
-@media(prefers-reduced-motion:reduce){.fill,.card,.btn{transition:none}}
+@media(prefers-reduced-motion:reduce){.scene,.fix li,.btn{transition:none!important}}
 </style>
 </head>
 <body>
 <main class="wrap">
   <header class="hero">
     <div>
-      <p class="kicker">대표님, 먼저 무료로 경험해 보세요</p>
+      <p class="kicker">대표님, 무료 2시간</p>
       <h1>회사 일,<br>AI Agent에게 맡기는 법</h1>
-      <p class="lead">견적서·회의록·주간 보고처럼 매주 반복되는 일을 골라, 대표님 회사에 맞는 AI Agent를 함께 만들어요.</p>
-      <div class="who"><b>신대식</b><span>Syn Dae Sik</span><span class="badge">재무설계사 AFPK<sup>®</sup></span></div>
+      <p class="lead">매주 반복되는 일 하나를 골라, 2시간 안에 우리 회사 1호 Agent로 만들어 드립니다.</p>
+      <p class="who"><b>신대식</b><span>Syn Dae Sik</span><span>AI Agent 코치</span></p>
+      <div class="ctas">
+        <a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSezdENyZWIfTjuFw0bzL9Mi_1FV6rkex1HXKddBg0VblZMlVg/viewform" target="_blank" rel="noopener">무료 2시간 신청 <small>(2분)</small></a>
+        <a class="btn line" href="tel:01020885383">전화 010-2088-5383</a>
+      </div>
     </div>
-    <div class="ctas" id="apply">
-      <p>무료 체험은 이렇게 신청하세요</p>
-      <a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSezdENyZWIfTjuFw0bzL9Mi_1FV6rkex1HXKddBg0VblZMlVg/viewform" target="_blank" rel="noopener">무료 체험 신청 <small>(2분)</small></a>
-      <a class="btn tel" href="tel:01020885383">전화 010-2088-5383</a>
-      <a class="btn tel" href="mailto:syn@synitart.com">메일 syn@synitart.com</a>
-      <p class="fine"><b style="color:var(--ink)">첫 상담과 우리 회사 1호 Agent 시연까지 무료예요.</b> 이어서 코칭을 받으실지는 보고 나서 정하시면 됩니다.</p>
-      <p class="fine">신청서는 구글 폼으로 받아요(로그인 없이 됩니다). 받는 항목과 보관 기간은 폼 첫 화면에 적어 두었어요.</p>
+
+    <div class="shorts" id="shorts" role="region" aria-roledescription="쇼츠" aria-label="20초 소개">
+      <div class="prog" aria-hidden="true" id="prog"></div>
+      <button class="tap" id="tap" aria-label="다음 장면"></button>
+      <div class="scene"><p class="tag">불편 1</p><p class="big">AI 써 봤는데…<br><em>결국 내가 다 고친다</em></p></div>
+      <div class="scene"><p class="tag">불편 2</p><p class="big">직원마다 쓰는 법이 달라<br><em>결과가 제각각</em></p></div>
+      <div class="scene"><p class="tag">불편 3</p><p class="big">회사 자료,<br><em>넣어도 되나 불안하다</em></p></div>
+      <div class="scene"><p class="big">문제는 AI가 아니라<br><em>「시키는 법」</em></p></div>
+      <div class="scene"><ul class="fix">
+        <li><b>양식 1개 + 세 문장</b>고칠 게 줄어든 초안</li>
+        <li><b>저장한 지시문</b>누가 써도 같은 결과</li>
+        <li><b>자료 신호등</b>넣을 것과 뺄 것 구분</li></ul></div>
+      <div class="scene"><p class="tag">견적서 한 건</p><p class="big"><s>60분</s> → <em>15분</em></p><p class="note">제안값 · 회사마다 다름</p></div>
+      <div class="scene"><p class="big">무료 2시간,<br><em>1호 Agent</em> 들고 가세요</p>
+        <a class="btn main" style="position:relative;z-index:2" href="https://docs.google.com/forms/d/e/1FAIpQLSezdENyZWIfTjuFw0bzL9Mi_1FV6rkex1HXKddBg0VblZMlVg/viewform" target="_blank" rel="noopener">무료 2시간 신청</a></div>
+      <div class="ctrl"><button id="pp" aria-pressed="false">멈춤</button><button id="re">처음부터</button></div>
     </div>
   </header>
 
-  <section aria-labelledby="how">
-    <h2 id="how">코칭은 이렇게 진행돼요</h2>
-    <ol class="steps">
-      <li><b>무료 체험 신청</b><span>업종과 줄이고 싶은 일을 적어 주세요.</span></li>
-      <li><b>업무 듣기</b><span>매주 시간이 가장 많이 드는 일을 같이 고릅니다.</span></li>
-      <li><b>1호 Agent 시연</b><span>대표님 회사 일을 가상 자료로 먼저 돌려 보여 드려요.</span></li>
-      <li><b>함께 만들기</b><span>직원분이 직접 쓰도록 같이 설정하고 익힙니다.</span></li>
-    </ol>
+  <section aria-labelledby="s1">
+    <h2 id="s1">불편 3개, 이렇게 풀어냅니다</h2>
+    <div class="solve" id="solve"></div>
   </section>
 
-  <section aria-labelledby="ex">
-    <h2 id="ex">이런 일을 줄여요 <small style="font-size:17px;color:var(--muted);font-weight:400">· 전문·IT 서비스 업종 예시</small></h2>
+  <section aria-labelledby="s2">
+    <h2 id="s2">무료 2시간 진행</h2>
+    <ol class="plan" id="plan"></ol>
+  </section>
+
+  <section aria-labelledby="s3">
+    <h2 id="s3">이런 일이 줄어요</h2>
     <div class="ex">
-      <div><b>제안서·견적서 초안</b><p class="num"><s>60분</s> → 15분</p><span>한 건 기준</span></div>
-      <div><b>회의록 → 후속 메일</b><p class="num"><s>30분</s> → 8분</p><span>한 건 기준</span></div>
-      <div><b>프로젝트 주간 보고</b><p class="num"><s>3시간</s> → 30분</p><span>한 주 기준</span></div>
+      <div><b>제안서·견적서 초안</b><p class="num"><s>60분</s> → 15분</p><span class="fine">한 건 기준</span></div>
+      <div><b>회의록 → 후속 메일</b><p class="num"><s>30분</s> → 8분</p><span class="fine">한 건 기준</span></div>
+      <div><b>주간 보고</b><p class="num"><s>3시간</s> → 30분</p><span class="fine">한 주 기준</span></div>
     </div>
-    <p class="fine">제안값입니다. 업종 자료로 잡은 예상 시간이고, 실제 줄어드는 시간은 회사마다 달라요. 금액·인원·계약 범위처럼 정해야 하는 칸은 Agent가 채우지 않고 사람이 정합니다.</p>
+    <p class="fine" style="margin-top:8px">제안값 · 전문·IT 서비스 업종 예시. 금액·인원·계약 범위는 사람이 정합니다.</p>
   </section>
 
   <section class="two" aria-label="강사 소개">
     <div>
-      <h2>AI·데이터 교육 6개 과정</h2>
-      <div class="total"><span>누적</span><b><span id="sum">3,951</span><small style="font-size:22px">시간</small></b></div>
-      <ul class="bars" id="bars"></ul>
-      <div class="story" style="margin-top:20px">
-        <p>법학을 공부했고, 법무법인 사무장으로 8년 동안 일했어요. 그 뒤 기업에서도 8년을 일하며 MBA를 마쳤습니다.</p>
-        <p>금융그룹 부서장 대상 AI Agent 교육에 실습코치로 함께했어요 (2026.11).</p>
+      <h2>신대식 · 실무 4분야 × AI</h2>
+      <ul class="fields" id="fields"></ul>
+      <div class="story">
+        <p>금융그룹 부서장 대상 AI Agent 교육 실습코치 (2026.11)</p>
+        <p class="fine">MBA 경영·전략</p>
       </div>
     </div>
     <div>
-      <h2>직접 만들어 운영하고 있어요</h2>
-      <div class="cards" id="sites"></div>
-      <div class="cards books" id="books"></div>
+      <h2>AI·데이터 교육 6개 과정</h2>
+      <div class="total"><span>누적</span><b><span id="sum"></span><small style="font-size:22px">시간</small></b></div>
+      <ul class="bars" id="bars"></ul>
     </div>
   </section>
 
+  <section aria-labelledby="s4">
+    <h2 id="s4">직접 만들어 운영 중</h2>
+    <div class="cards" id="sites"></div>
+  </section>
+
+  <section aria-labelledby="s5">
+    <h2 id="s5">비용</h2>
+    <div class="price">
+      <div class="free"><b>첫 만남</b><p class="won">무료 2시간</p><span class="fine">1호 Agent 완성 + 1주 뒤 점검</span></div>
+      <div><b>원격형 코칭</b><p class="won">49만 원</p><span class="fine">이어서 받을지는 대표님 결정</span></div>
+      <div><b>방문형 코칭</b><p class="won">99만 원</p><span class="fine">이어서 받을지는 대표님 결정</span></div>
+    </div>
+    <p class="fine" style="margin-top:8px">부가세·AI 이용료 별도. 무료 2시간 이후 유료 전환은 대표님이 신청하실 때만 진행합니다.</p>
+  </section>
+
+  <div class="end">
+    <h2>반복 업무 1개만 정해 오세요</h2>
+    <div class="ctas">
+      <a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLSezdENyZWIfTjuFw0bzL9Mi_1FV6rkex1HXKddBg0VblZMlVg/viewform" target="_blank" rel="noopener">무료 2시간 신청 <small>(2분)</small></a>
+      <p class="fine">메일 syn@synitart.com · 신청서는 로그인 없이 작성</p>
+    </div>
+  </div>
+
   <footer>
-    <p>신대식 · syn@synitart.com · 010-2088-5383</p>
-    <p>AI Agent 코칭은 업무 자동화 교육이에요.</p>
+    <p>SynItArt | 대표 Syn Dae Sik · syn@synitart.com · 010-2088-5383</p>
+    <p>AI Agent 코칭은 업무 자동화 교육입니다. 보험·금융 상품 권유를 하지 않습니다.</p>
   </footer>
 </main>
-<a class="btn main sticky" href="https://docs.google.com/forms/d/e/1FAIpQLSezdENyZWIfTjuFw0bzL9Mi_1FV6rkex1HXKddBg0VblZMlVg/viewform" target="_blank" rel="noopener">무료 체험 신청</a>
+<a class="btn main sticky" href="https://docs.google.com/forms/d/e/1FAIpQLSezdENyZWIfTjuFw0bzL9Mi_1FV6rkex1HXKddBg0VblZMlVg/viewform" target="_blank" rel="noopener">무료 2시간 신청</a>
 <script>
 {
-const courses=[["AI PM 과정",348,"2026.11 수료"],["AI 스마트팜 팩토리",52,"2026.8"],["AI 창업캠프",1120,"2026.2"],["심층 데이터 분석 개발자 과정",349,"2025"],["AI 부트캠프",1120,"2024"],["빅데이터 분석·시각화",962,"2023"]];
+const solve=[
+ ["AI 써 봤는데 결국 내가 다 고친다","양식 1개 + 세 문장","대표님이 쓰던 양식을 그대로 넣고, 지시를 세 문장으로 고정합니다.","법학 · 법무법인 실무 8년 — 서식대로 쓰는 서류 업무"],
+ ["직원마다 쓰는 법이 달라 결과가 제각각","저장한 지시문","잘 나온 지시문을 저장해 직원 누구나 같은 결과를 냅니다.","기업 실무 8년 · MBA · AI PM 과정 348시간"],
+ ["회사 자료, 넣어도 되나 불안하다","자료 신호등","빨강(개인정보·계약 금액)은 지우고, 초록만 넣는 규칙을 먼저 정합니다.","개인정보보호 일반·전문과정 · 산업안전기사(위험 먼저 거르기)"]];
+document.getElementById('solve').innerHTML=solve.map(s=>`<div class="row"><div><span class="k">불편</span><p class="p">${s[0]}</p></div><div class="m"><span class="k">풀어내는 법</span><b>${s[1]}</b><p class="w">${s[2]}</p></div><div><span class="k">이 방법의 바탕</span><p class="w">${s[3]}</p></div></div>`).join('');
+
+const plan=[["0:00","업무 고르기","반복 업무 1개"],["0:10","업종 시연","초안 + 사람이 확인"],["0:20","자료 신호등","넣어도 되는 자료"],["0:35","1호 Agent 만들기","저장한 지시문 1개"],["1:05","시간 재기","지금 분 → 줄어든 분"],["1:20","다음 걸음","결정은 대표님"],["+1주","원격 점검 30분","실제 줄어든 시간"]];
+document.getElementById('plan').innerHTML=plan.map((p,i)=>`<li${i===6?' class="after"':''}><span class="t">${p[0]}</span><span class="d">${p[1]}</span><span class="o">${p[2]}</span></li>`).join('');
+
+const fields=[["법률","법학 전공 · 법무법인 실무 8년"],["안전","산업안전기사 · 소방설비기사(기계·전기)"],["금융","재무설계사 AFPK<sup>®</sup>"],["농업","딸기재배기술 80시간 · AI 스마트팜 52시간"]];
+document.getElementById('fields').innerHTML=fields.map(f=>`<li><b>${f[0]}</b><span>${f[1]}</span></li>`).join('');
+
+const courses=[["AI PM 과정",348,"2026.11"],["AI 스마트팜 팩토리",52,"2026.8"],["AI 창업캠프",1120,"2026.2"],["심층 데이터 분석 개발자",349,"2025"],["AI 부트캠프",1120,"2024"],["빅데이터 분석·시각화",962,"2023"]];
 const max=Math.max(...courses.map(c=>c[1]));
-document.getElementById('bars').innerHTML=courses.map(c=>`<li class="bar"><div class="t"><span>${c[0]}</span><span>${c[1].toLocaleString()}시간 · ${c[2]}</span></div><div class="track" aria-hidden="true"><div class="fill" data-w="${(c[1]/max*100).toFixed(1)}"></div></div></li>`).join('');
-requestAnimationFrame(()=>document.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%'));
+document.getElementById('bars').innerHTML=courses.map(c=>`<li class="bar"><div class="t"><span>${c[0]}</span><span>${c[1].toLocaleString()}시간 · ${c[2]}</span></div><div class="track" aria-hidden="true"><div class="fill" style="width:${(c[1]/max*100).toFixed(1)}%"></div></div></li>`).join('');
 document.getElementById('sum').textContent=courses.reduce((a,c)=>a+c[1],0).toLocaleString();
-const sites=[
- ["HeirWise™","상속·증여 계산기","https://finitart.com/calculator.html","finitart.com","--hw"],
- ["SynBerry","AI 스마트팜으로 기르고, 나누고, 체험해요","https://synberry.synitart.com/","synberry.synitart.com","--sb"]];
-const books=[
- ["『상속설계의 기술』","법정상속분·유류분·증여 설계·상속재원까지 한 권에 담았어요.","https://finitart.com/book.html","finitart.com/book.html","--hw"],
- ["『딸기재배의 정석』","육묘부터 유통·경영까지 엮은 재배 교과서예요. 저작권 등록 2026.11","https://synberry.synitart.com/book.html","synberry.synitart.com/book.html","--sb"]];
-const card=s=>!s[2]?`<div class="card" style="--c:var(${s[4]});border-top-style:dashed"><span class="n">${s[0]}</span><span class="d">${s[1]}</span><span class="u" style="color:var(--muted)">사이트 준비 중</span></div>`:`<a class="card" style="--c:var(${s[4]})" href="${s[2]}" target="_blank" rel="noopener"><span class="n">${s[0]}</span><span class="d">${s[1]}</span><span class="u">${s[3]} ↗</span></a>`;
-document.getElementById('sites').innerHTML=sites.map(card).join('');
-document.getElementById('books').innerHTML=books.map(card).join('');
+
+const sites=[["HeirWise™","상속·증여 계산기","https://finitart.com/calculator.html","finitart.com","--hw"],["SynBerry","AI 스마트팜 6차산업","https://synberry.synitart.com/","synberry.synitart.com","--sb"],["『상속설계의 기술』","법정상속분·유류분·증여 설계","https://finitart.com/book.html","finitart.com/book.html","--hw"],["『딸기재배의 정석』","저작권 등록 제C-2026-063855호","https://synberry.synitart.com/book.html","synberry.synitart.com/book.html","--sb"]];
+document.getElementById('sites').innerHTML=sites.map(s=>`<a class="card" style="--c:var(${s[4]})" href="${s[2]}" target="_blank" rel="noopener"><span class="n">${s[0]}</span><span class="d">${s[1]}</span><span class="u">${s[3]} ↗</span></a>`).join('');
+
+/* 쇼츠 */
+const box=document.getElementById('shorts'),scenes=[...box.querySelectorAll('.scene')],prog=document.getElementById('prog'),pp=document.getElementById('pp');
+const dur=[3000,3000,3000,3000,4500,3000,0];
+prog.innerHTML=scenes.map(()=>'<i><b></b></i>').join('');
+const bars=[...prog.children];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let idx=0,timer=null,start=0,raf=0,paused=reduce;
+try{if(localStorage.getItem('coachShortsPaused')==='1')paused=true}catch(e){}
+function show(i){
+  idx=Math.max(0,Math.min(i,scenes.length-1));
+  scenes.forEach((s,k)=>{s.classList.toggle('on',k===idx);s.setAttribute('aria-hidden',k===idx?'false':'true')});
+  bars.forEach((b,k)=>{b.classList.toggle('done',k<idx);b.firstChild.style.width=k<idx?'100%':'0'});
+  clearTimeout(timer);cancelAnimationFrame(raf);
+  if(!paused&&dur[idx]){start=performance.now();tick();timer=setTimeout(()=>show(idx+1),dur[idx])}
+  if(idx===scenes.length-1)bars[idx].firstChild.style.width='100%';
+}
+function tick(){const p=Math.min(1,(performance.now()-start)/dur[idx]);bars[idx].firstChild.style.width=(p*100)+'%';if(p<1&&!paused)raf=requestAnimationFrame(tick)}
+function setPaused(v){paused=v;pp.textContent=v?'재생':'멈춤';pp.setAttribute('aria-pressed',String(v));try{localStorage.setItem('coachShortsPaused',v?'1':'0')}catch(e){}show(idx)}
+pp.addEventListener('click',()=>setPaused(!paused));
+document.getElementById('re').addEventListener('click',()=>show(0));
+document.getElementById('tap').addEventListener('click',()=>show(idx+1));
+box.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
+pp.textContent=paused?'재생':'멈춤';pp.setAttribute('aria-pressed',String(paused));
+show(0);
 }
 </script>
 </body>
